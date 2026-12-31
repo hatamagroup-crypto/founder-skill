@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 *.tmp
+
+# Private business data written by the founder skills (idea, prices, margins, plan)
+/founder/
